@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">QCI 探针</string>
+    <string name="nav_rf">射频</string>
+    <string name="nav_qos">压测</string>
+    <string name="nav_guide">指南</string>
+    <string name="nav_history">记录</string>
+    <string name="rf_title">实时射频遥测</string>
+    <string name="qos_title">QoS 优先级压测</string>
+    <string name="guide_title">免 Root 工程指南</string>
+    <string name="history_title">本机检测记录</string>
+    <string name="save_rf_snapshot">保存射频快照</string>
+    <string name="snapshot_saved">已保存当前射频快照到本机</string>
+    <string name="probe_saved">已保存 QoS 压测报告到本机</string>
+    <string name="copied_to_clipboard">已复制到剪贴板</string>
+    <string name="dialer_unavailable">未能打开系统拨号盘，已将代码复制到剪贴板</string>
+    <string name="grant_permissions">授予射频监测权限</string>
+    <string name="permission_banner_title">开启完整蜂窝基站遥测</string>
+    <string name="permission_banner_desc">Android 规定读取基站 PCI、频段及 RSRP/SINR 需要前台位置与电话状态权限。数据仅在本机处理，绝不上传。</string>
+    <string name="non_root_notice_title">非 Root 检测说明</string>
+    <string name="non_root_notice_desc">普通非 Root 应用无法直读基带 NAS 信令中的精确 QCI/5QI。本页通过空闲延迟、负载延迟膨胀（Bufferbloat）与吞吐压测结合实时射频质量进行行为推断，并可在「指南」页通过工程模式核对实测值。</string>
+    <string name="start_probe">开始 QoS 优先级探测</string>
+    <string name="stop_probe">中止当前探测</string>
+    <string name="cqi_vs_qci_title">CQI 不是 QCI</string>
+    <string name="cqi_vs_qci_body">CQI（信道质量指示，0–15）由手机基带根据当前无线信号信噪比计算上报，用于决定调制编码速率，公开 API 可直读。\n\nQCI（4G 服务质量等级标识，1–9）或 5QI（5G）由运营商核心网按 SIM 卡套餐策略下发，决定基站拥塞时的排班优先级，非 Root 无法由普通应用直读。</string>
+</resources>
